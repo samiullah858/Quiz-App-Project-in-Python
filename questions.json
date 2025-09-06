@@ -1,0 +1,85 @@
+{
+    "quiz": [
+      {
+        "question": "What is the capital of France?",
+        "options": ["Berlin", "Madrid", "Paris", "Rome"],
+        "answer": "Paris"},
+      {
+       "question": "Which planet is known as the Red Planet?",
+       "options": ["Earth", "Mars", "Jupiter", "Venus"],
+       "answer": "Mars"},
+      {
+       "question": "What is the largest mammal?",
+       "options": ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"], 
+       "answer": "Blue Whale"},
+      {
+       "question": "Who wrote 'Hamlet'?",
+       "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"], 
+       "answer": "William Shakespeare"},
+      {
+       "question": "What is the chemical symbol for gold?",
+       "options": ["Ag", "Au", "Pb", "Fe"], 
+       "answer": "Au"},
+      {
+       "question": "How many continents are there?",
+       "options": ["5", "6", "7", "8"],
+       "answer": "7"},
+      {
+       "question": "What is the capital of Japan?",
+       "options": ["Seoul", "Beijing", "Tokyo", "Bangkok"],
+       "answer": "Tokyo"},
+      {
+       "question": "Which gas do plants use for photosynthesis?",
+       "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+       "answer": "Carbon Dioxide"},
+      {
+       "question": "Who developed the theory of relativity?",
+       "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Nikola Tesla"],
+       "answer": "Albert Einstein"},
+      {
+       "question": "Which ocean is the largest?",
+       "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+       "answer": "Pacific"},
+      {
+       "question": "How many bones are in the human body?",
+       "options": ["200", "206", "212", "218"],
+       "answer": "206"},
+      {
+       "question": "What is the tallest mountain in the world?",
+       "options": ["K2", "Mount Everest", "Kilimanjaro", "Makalu"],
+       "answer": "Mount Everest"},
+      {
+       "question": "Who painted the Mona Lisa?",
+       "options": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Claude Monet"],
+       "answer": "Leonardo da Vinci"},
+      {
+       "question": "What is the hardest natural substance on Earth?",
+       "options": ["Gold", "Iron", "Diamond", "Quartz"],
+       "answer": "Diamond"},
+      {
+       "question": "Which planet is closest to the Sun?",
+       "options": ["Mercury", "Venus", "Earth", "Mars"],
+       "answer": "Mercury"},
+      {
+       "question": "What is the main ingredient in guacamole?",
+       "options": ["Tomato", "Avocado", "Cucumber", "Pepper"],
+       "answer": "Avocado"},
+      {
+       "question": "Which element has the chemical symbol 'O'?",
+       "options": ["Oxygen", "Gold", "Silver", "Iron"],
+       "answer": "Oxygen"},
+      {
+       "question": "Which country is famous for the Great Wall?",
+       "options": ["Japan", "China", "India", "Russia"],
+       "answer": "China"},
+      {
+       "question": "What is the smallest prime number?",
+       "options": ["0", "1", "2", "3"],
+        "answer": "2"},
+      {
+       "question": "What is the capital of Italy?",
+       "options": ["Rome", "Milan", "Naples", "Venice"],
+       "answer": "Rome"}
+    ]
+  }
+  
